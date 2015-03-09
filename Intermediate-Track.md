@@ -3,12 +3,11 @@
 ###Cleaning and reorganizing your data
 **Link:** http://swirlstats.com/students.html
 
-Once you get the hang of using functions, use manipulate and tidy up your data using ```dplyr``` and ```tidyr```! Interactive tutorial courtesy of [Swirl](http://swirlstats.com/). Install the Swirl package, load it, and locate the "Getting and Cleaning Data" course:
+The raw data you collect in the field will rarely be ready to analyze or visualize until you tidy it up! If you don't know what a tidy dataset is, you can read more about it [here](http://vita.had.co.nz/papers/tidy-data.pdf). 
+
+Know what a tidy data set is? Great. Learn how to manipulate and tidy up your data using the ```dplyr``` and ```tidyr``` packages in R! Interactive tutorial courtesy of [Swirl](http://swirlstats.com/). Install the Swirl package, load it, and locate the "Getting and Cleaning Data" course:
 
 ```{r}
 install_from_swirl("Getting and Cleaning Data")
 ```
-
-
-
 
