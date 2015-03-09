@@ -1,4 +1,4 @@
-**[Something about functions/function definition]***
+[*Some tutorial on functions/function definition*]
 
 ###Cleaning and reorganizing your data
 **Link:** http://swirlstats.com/students.html
