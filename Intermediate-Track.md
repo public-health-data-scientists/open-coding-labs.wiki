@@ -11,3 +11,5 @@ Know what a tidy data set is? Great. Learn how to manipulate and tidy up your da
 install_from_swirl("Getting and Cleaning Data")
 ```
 
+If you don't have time for a walkthrough, you can explore [this post on dplyr](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) and [this post on tidyr](http://blog.rstudio.org/2014/07/22/introducing-tidyr/).
+
