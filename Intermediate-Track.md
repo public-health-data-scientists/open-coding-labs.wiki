@@ -39,6 +39,6 @@ Get an overview of the data, questions, and tools that data analysts and data sc
 Solidify your R knowledge
 
 ##[Reproducible Research](https://www.coursera.org/course/repdata)
-Learn how to create Markdown docs, which let you knit together text, code, and graphs all in a single report! A fundamental tool in creating a reproducible research project.
+You're halfway through your data analysis, and you've amassed a bunch of code, text, and graphs. Wouldn't it be neat if there were some way of knitting all of this stuff together? Well, there is! Learn how to create Markdown docs--a fundamental tool for reproducible research projects.
 
 
