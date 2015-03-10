@@ -13,7 +13,7 @@ The nice way of repeating elements of code is to use a loop of some sort. A loop
 
 # Data Manipulations
 
-## [Cleaning and reorganizing your data](http://swirlstats.com/students.html)
+## [Getting and Cleaning Data](http://swirlstats.com/students.html)
 
 The raw data you collect in the field will rarely be ready to analyze or visualize until you tidy it up! If you don't know what a tidy dataset is, you can read more about it [here](http://vita.had.co.nz/papers/tidy-data.pdf). 
 
