@@ -40,7 +40,7 @@ What kind of public health people would we be without smashing your head over wi
 
 ## [Quick Intro to ggplot2](http://blog.echen.me/2012/01/17/quick-introduction-to-ggplot2/)
 
-Is there anything worse than typing PROC SORT and PROC FREQ over and over again in your SAS code? Yes. That would be making any kind of visualization––histograms, scatterplots, line graphs, boxplots, etc. Learn how to use the ```ggplot2``` package in R to create graphs of substance with this quick intro, and then take a look at [the documentation](http://docs.ggplot2.org/current/) to explore all the possibilities!
+Is there anything worse than typing PROC SORT and PROC FREQ over and over again in your SAS code? Yes. Yes there is. And that would be making ANY kind of visualization in SAS: histograms, scatterplots, line graphs, boxplots... the list goes on. Learn to love data visualizations using the ```ggplot2``` package in R. Find out [how it works](https://ramnathv.github.io/pycon2014-r/visualize/ggplot2.html) and explore the [the documentation](http://docs.ggplot2.org/current/) to find the function that meets your visualization needs!
 
 # Coursera Courses
 
