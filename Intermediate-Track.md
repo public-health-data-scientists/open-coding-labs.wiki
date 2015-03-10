@@ -19,5 +19,8 @@ If you don't have time for a walkthrough, you can explore [this post on dplyr](h
 
 # Coursera Courses
 
-##[R Programming](https://www.coursera.org/course/rprog): Solidify your R knowledge
-##[Data Scientist's Toolbox](https://www.coursera.org/course/datascitoolbox): Get an overview of the data, questions, and tools that data analysts and data scientists work with.
+##[R Programming](https://www.coursera.org/course/rprog)
+Solidify your R knowledge
+
+##[Data Scientist's Toolbox](https://www.coursera.org/course/datascitoolbox)
+Get an overview of the data, questions, and tools that data analysts and data scientists work with.
