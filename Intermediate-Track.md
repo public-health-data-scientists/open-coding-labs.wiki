@@ -4,12 +4,23 @@
 
 R has many built in functions, and you can access many more by installing new packages. So there’s no-doubt you already *use* functions. This guide will show how to write your own functions, and explain why this is helpful for writing nice R code.
 
+## [Functions: Digging Deeper](http://software-carpentry.org/v5/novice/r/02-func-R.html)
+
+How do functions work exactly? This guide gives you a decent primer about what's going on under the hood so you can learn how to create functions with ease.
+
+## [Functions: Advanced](http://adv-r.had.co.nz/Functions.html)
+
+So you think you know functions? Think again. Take a trip down function lane with Hadley Wickham as he teaches you everything you needed to know about R and more.
+
 # Loops
 
 ## [Repeating Things in R](http://nicercode.github.io/guides/repeating-things/)
 
 The nice way of repeating elements of code is to use a loop of some sort. A loop is a coding structure that reruns the same bit of code over and over, but with only small fragments differing between runs. In R there is a whole family of looping functions, each with their own strengths. This resource will get you started.
 
+## [Meet the "apply()" Family](https://nsaunders.wordpress.com/2010/08/20/a-brief-introduction-to-apply-in-r/)
+
+`apply`, `sapply`, `lapply`, `vapply`, `mapply`, `tapply` - why are there so many and when the heck am I supposed to use them? This blog post answers your burning questions.
 
 # Data Manipulations
 
