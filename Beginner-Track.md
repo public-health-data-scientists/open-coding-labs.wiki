@@ -6,12 +6,11 @@
 
 **Topics covered:**
 
-* Introduction: First steps, including downloading R and RStudio, setting your working directory and installing and using packages.
 * Get your data into R: Importing local and remote files, copying data from your clipboard, saving after import.
-* Easy ways to do basic data analysis: Examining a data object, seeing basic stats with one line of code, slicing/subsetting your data.
+* Easy ways to do basic data analysis: Examining a data object, slicing/subsetting your data.
 * Painless data visualization: Base R graphics, ggplot2, adding color, exporting graphics.
-* Syntax quirks: A few ways in which R is most unlike other programming languages -- learn these and you'll be ready to tackle R's idiosyncrasies. Plus: How to use SQL syntax within R.
-* Additional resources: More than 60 recommended websites, videos, blogs, social media/communities, software and books to help you on your R journey.
+* Syntax quirks: A few ways in which R is most unlike other programming languages. Plus: How to use SQL syntax within R.
+* Additional resources
 
 ## Interactive R Walkthroughs
 
