@@ -32,7 +32,7 @@ Ever needed to reshape data from a "long" to "wide" format? Well, you can finall
 
 # Regression Analysis
 
-[UCLA IDRE: Data Analysis Examples](http://www.ats.ucla.edu/stat/dae/)
+## [UCLA IDRE: Data Analysis Examples](http://www.ats.ucla.edu/stat/dae/)
 
 What kind of public health people would we be without smashing your head over with some regression? While far from the most exciting to look at resource out there, UCLA IDRE has some solid examples on how to do regression analysis in R. You can even compare the code to STATA and SAS before you wave goodbye to them forever. Good riddance!
 
