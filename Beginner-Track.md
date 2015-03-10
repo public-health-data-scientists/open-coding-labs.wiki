@@ -1,7 +1,7 @@
 
-#Interactive R walkthroughs
+## Interactive R walkthroughs
 
-## Swirl
+### Swirl
 **Link**: http://swirlstats.com/students.html
 
 New to R? Don't know where to start? With the help of [Swirl](http://swirlstats.com/), you can learn how to use R straight out of RStudio. Install the Swirl package, load it, and follow the instructions. 
@@ -22,7 +22,7 @@ install_from_swirl("R Programming")
 - Simulations
 - Dates and Times
 
-## Codeschool
+### Codeschool
 
 **Link**: https://www.codeschool.com/courses/try-r
 
