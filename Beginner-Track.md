@@ -38,7 +38,9 @@ For a quick start on R, no installations required. For those of you who want a t
 - Data Frames: Organizing values into data frames, loading frames from files and merging them.
 - Real-World Data: Testing for correlation between data sets, linear models, and extending R with additional libraries.
 
-## R Style Guide
+## Best Practices
+
+### R Style Guide
 
 **Link**: http://adv-r.had.co.nz/Style.html
 
