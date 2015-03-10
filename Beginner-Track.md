@@ -53,8 +53,12 @@ For a quick start on R, no installations required. For those of you who want a t
 
 # Best Practices
 
-## R Style Guide
+## [R Style Guide](http://adv-r.had.co.nz/Style.html)
 
 **Link**: http://adv-r.had.co.nz/Style.html
 
 As with any programming language, a consistent style is key to effective collaboration, communication, and organization. In this brief documentation, you will learn suggested coding conventions in R. If you're not a fan of the underscores, check out this [alternative style guide](http://google-styleguide.googlecode.com/svn/trunk/Rguide.xml). In any case, **be consistent!**
+
+## LCFD (Load, Clean Func, Do)
+
+http://stackoverflow.com/questions/1429907/workflow-for-statistical-analysis-and-report-writing/1434424#1434424
