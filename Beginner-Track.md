@@ -12,9 +12,9 @@
 * Syntax quirks: A few ways in which R is most unlike other programming languages. Plus: How to use SQL syntax within R.
 * Additional resources
 
-## Interactive R Walkthroughs
+# Interactive R Walkthroughs
 
-### Swirl
+## Swirl
 **Link**: http://swirlstats.com/students.html
 
 New to R? Don't know where to start? With the help of [Swirl](http://swirlstats.com/), you can learn how to use R straight out of RStudio. Install the Swirl package, load it, and follow the instructions. 
@@ -35,7 +35,7 @@ install_from_swirl("R Programming")
 - Simulations
 - Dates and Times
 
-### Codeschool
+## Codeschool
 
 **Link**: https://www.codeschool.com/courses/try-r
 
@@ -51,9 +51,9 @@ For a quick start on R, no installations required. For those of you who want a t
 - Data Frames: Organizing values into data frames, loading frames from files and merging them.
 - Real-World Data: Testing for correlation between data sets, linear models, and extending R with additional libraries.
 
-## Best Practices
+# Best Practices
 
-### R Style Guide
+## R Style Guide
 
 **Link**: http://adv-r.had.co.nz/Style.html
 
