@@ -22,8 +22,13 @@ Know what a tidy data set is? Great. Learn how to manipulate and tidy up your da
 ```{r}
 install_from_swirl("Getting and Cleaning Data")
 ```
+## [dplyr: wrangle data with SQL-like syntax](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html)
 
-If you don't have time for a walkthrough, you can explore [this post on dplyr](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) and [this post on tidyr](http://blog.rstudio.org/2014/07/22/introducing-tidyr/).
+The `dplyr` library includes simple methods to implement the split-apply-combine logic of data transformations. Need to get the mean height value stratified by gender? Easy. Need to call a complex user-created function on grouped variables? Done. This guide walks you through the basics of `dplyr` with worked examples. Stop wasting time and start dplyr-ing today!
+
+## [tidyr: reshape data like no tomorrow](http://blog.rstudio.org/2014/07/22/introducing-tidyr/)
+
+Ever needed to reshape data from a "long" to "wide" format? Well, you can finally stop hassling with PROC TRANSPOSE. `tidyr` solves all your problems with two easy-to-use functions: `gather()` and `spread()`.
 
 # Coursera Courses
 
