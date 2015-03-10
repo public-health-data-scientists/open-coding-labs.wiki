@@ -1,5 +1,3 @@
-[*Some tutorial on functions/function definition*]
-
 # Swirl
 
 ### Data Manipulation with `dplyr`
