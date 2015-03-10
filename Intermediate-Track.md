@@ -1,6 +1,6 @@
 # Functions
 
-## [Gentle Introduction to Functions](http://nicercode.github.io/guides/functions/)
+## [Functions: A Gentle Introduction](http://nicercode.github.io/guides/functions/)
 
 R has many built in functions, and you can access many more by installing new packages. So there’s no-doubt you already *use* functions. This guide will show how to write your own functions, and explain why this is helpful for writing nice R code.
 
