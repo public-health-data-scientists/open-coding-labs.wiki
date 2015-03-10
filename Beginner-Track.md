@@ -37,3 +37,9 @@ For a quick start on R, no installations required. For those of you who want a t
 - Factors: Creating and plotting categorized data.
 - Data Frames: Organizing values into data frames, loading frames from files and merging them.
 - Real-World Data: Testing for correlation between data sets, linear models, and extending R with additional libraries.
+
+## R Style Guide
+
+**Link**: http://adv-r.had.co.nz/Style.html
+
+As with any programming language, a consistent style is key to effective collaboration, communication, and organization. In this brief documentation, you will learn suggested coding conventions in R. If you're not a fan of the underscores, check out this [alternative style guide](http://google-styleguide.googlecode.com/svn/trunk/Rguide.xml). In any case, BE CONSISTENT!
