@@ -42,4 +42,4 @@ For a quick start on R, no installations required. For those of you who want a t
 
 **Link**: http://adv-r.had.co.nz/Style.html
 
-As with any programming language, a consistent style is key to effective collaboration, communication, and organization. In this brief documentation, you will learn suggested coding conventions in R. If you're not a fan of the underscores, check out this [alternative style guide](http://google-styleguide.googlecode.com/svn/trunk/Rguide.xml). In any case, BE CONSISTENT!
+As with any programming language, a consistent style is key to effective collaboration, communication, and organization. In this brief documentation, you will learn suggested coding conventions in R. If you're not a fan of the underscores, check out this [alternative style guide](http://google-styleguide.googlecode.com/svn/trunk/Rguide.xml). In any case, **be consistent!**
