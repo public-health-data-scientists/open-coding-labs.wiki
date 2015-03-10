@@ -1,5 +1,7 @@
 [*Some tutorial on functions/function definition*]
 
+# Swirl
+
 ### Data Manipulation with `dplyr`
 
 ### Cleaning and reorganizing your data
@@ -15,3 +17,7 @@ install_from_swirl("Getting and Cleaning Data")
 
 If you don't have time for a walkthrough, you can explore [this post on dplyr](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) and [this post on tidyr](http://blog.rstudio.org/2014/07/22/introducing-tidyr/).
 
+# Coursera Courses
+
+##[R Programming](https://www.coursera.org/course/rprog): Solidify your R knowledge
+##[Data Scientist's Toolbox](https://www.coursera.org/course/datascitoolbox): Get an overview of the data, questions, and tools that data analysts and data scientists work with.
