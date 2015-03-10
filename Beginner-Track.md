@@ -1,6 +1,6 @@
-## Getting Started
+# Getting Started
 
-### Learn to Use R: Hands-On Guide
+## Learn to Use R: Hands-On Guide
 
 **Link:** http://core0.staticworld.net/assets/2015/02/20/r4beginners_v3.pdf
 
