@@ -10,6 +10,10 @@
 * Syntax quirks: A few ways in which R is most unlike other programming languages. Plus: How to use SQL syntax within R.
 * Additional resources
 
+## [Data Structures in R](https://ramnathv.github.io/pycon2014-r/learn/structures.html)
+
+To make the best of the R language, you'll need a strong understanding of the basic data types and data structures and how to operate on those. It is **very important** to understand because these are the objects you will manipulate on a day-to-day basis in R.
+
 # Interactive R Walkthroughs
 
 ## [Swirl](http://swirlstats.com/students.html)
