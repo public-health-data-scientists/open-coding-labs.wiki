@@ -1,5 +1,7 @@
 
-###Interactive R walkthrough
+#Interactive R walkthroughs
+
+## Swirl
 **Link**: http://swirlstats.com/students.html
 
 New to R? Don't know where to start? With the help of [Swirl](http://swirlstats.com/), you can learn how to use R straight out of RStudio. Install the Swirl package, load it, and follow the instructions. 
@@ -9,7 +11,7 @@ New to R? Don't know where to start? With the help of [Swirl](http://swirlstats.
 ```{r}
 install_from_swirl("R Programming")
 ```
-Topics covered:
+**Topics covered:**
 
 - Workspace and files
 - Working with vectors
@@ -19,3 +21,19 @@ Topics covered:
 - ```lapply```, ```sapply```, ```vapply```, ```tapply```
 - Simulations
 - Dates and Times
+
+## Codeschool
+
+**Link**: https://www.codeschool.com/courses/try-r
+
+For a quick start on R, no installations required. For those of you who want a taste of what it's like coding in R.
+
+**Topics covered:**
+
+- Using R: A gentle introduction to R expressions, variables, and functions.
+- Vectors: Grouping values into vectors, then doing arithmetic and graphs with them.
+- Matrices: Creating and graphing two-dimensional data sets.
+- Summary Statistics: Calculating and plotting some basic statistics: mean, median, and standard deviation.
+- Factors: Creating and plotting categorized data.
+- Data Frames: Organizing values into data frames, loading frames from files and merging them.
+- Real-World Data: Testing for correlation between data sets, linear models, and extending R with additional libraries.
