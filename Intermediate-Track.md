@@ -32,8 +32,13 @@ Ever needed to reshape data from a "long" to "wide" format? Well, you can finall
 
 # Coursera Courses
 
+##[Data Scientist's Toolbox](https://www.coursera.org/course/datascitoolbox)
+Get an overview of the data, questions, and tools that data analysts and data scientists work with.
+
 ##[R Programming](https://www.coursera.org/course/rprog)
 Solidify your R knowledge
 
-##[Data Scientist's Toolbox](https://www.coursera.org/course/datascitoolbox)
-Get an overview of the data, questions, and tools that data analysts and data scientists work with.
+##[Reproducible Research](https://www.coursera.org/course/repdata)
+Learn how to create Markdown docs, which let you knit together text, code, and graphs all in a single report! A fundamental tool in creating a reproducible research project.
+
+
