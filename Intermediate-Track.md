@@ -1,7 +1,16 @@
-# Swirl
+## Gentle Introduction to Functions
 
-### Data Manipulation with `dplyr`
+**Link:** http://nicercode.github.io/guides/functions/
 
+R has many built in functions, and you can access many more by installing new packages. So there’s no-doubt you already *use* functions. This guide will show how to write your own functions, and explain why this is helpful for writing nice R code.
+
+## Repeating Things in R
+
+**Link:** http://nicercode.github.io/guides/repeating-things/
+
+The nice way of repeating elements of code is to use a loop of some sort. A loop is a coding structure that reruns the same bit of code over and over, but with only small fragments differing between runs. In R there is a whole family of looping functions, each with their own strengths. This resource will get you started.
+
+## Swirl
 ### Cleaning and reorganizing your data
 **Link:** http://swirlstats.com/students.html
 
