@@ -49,9 +49,37 @@ What kind of public health people would we be without smashing your head over wi
 
 # Data Visualization
 
-## [Quick Intro to ggplot2](http://blog.echen.me/2012/01/17/quick-introduction-to-ggplot2/)
+## R
+
+### [Quick Intro to ggplot2](http://blog.echen.me/2012/01/17/quick-introduction-to-ggplot2/)
 
 Is there anything worse than typing PROC SORT and PROC FREQ over and over again in your SAS code? Yes. Yes there is. And that would be making ANY kind of visualization in SAS: histograms, scatterplots, line graphs, boxplots... the list goes on. Learn to love data visualizations using the ```ggplot2``` package in R. Find out [how it works](https://ramnathv.github.io/pycon2014-r/visualize/ggplot2.html) and explore the [the documentation](http://docs.ggplot2.org/current/) to find the function that meets your visualization needs!
+
+## D3
+
+D3 is a great JavaScript library for building some beautiful, interactive data visualizations. Before diving into D3, one should probably have the following:
+
+	• a basic knowledge of HTML/CSS,
+	• a basic knowledge of javascript,
+	• a fair understanding of data visualization principles.
+
+This [Quora post](http://www.quora.com/How-do-I-learn-D3-js) fleshes out what “basic” means in this particular context. Good primers to get started with D3:
+
+### [Scott Murray’s D3 Book](http://chimera.labs.oreilly.com/books/1230000000345/index.html)
+
+Lots of code snippets, set-up guides, and worked examples
+
+### [Udacity Course](https://www.udacity.com/course/ud507)
+
+If you like MOOCs, this is probably the best resource right now for learning D3 and Data Visualization.
+
+### [Official D3 Wiki](https://github.com/mbostock/d3/wiki/Tutorials)
+
+Links to tons of tutorials written by D3 users around the world.
+
+### [2000 D3 Examples and Demos](http://techslides.com/over-2000-d3-js-examples-and-demos)
+
+If you’re ready to move past the introductory material, the best way to hone your skills is to find a D3 visualization you’re particularly interested in and work methodically through the source code. Take the time to understand what each function does and how the code ultimately generated the graph. There are tons of D3 examples on this site, so there should be no problem finding a cool viz.
 
 # Coursera Courses
 
