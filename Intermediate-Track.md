@@ -55,7 +55,7 @@ What kind of public health people would we be without smashing your head over wi
 
 Is there anything worse than typing PROC SORT and PROC FREQ over and over again in your SAS code? Yes. Yes there is. And that would be making ANY kind of visualization in SAS: histograms, scatterplots, line graphs, boxplots... the list goes on. Learn to love data visualizations using the ```ggplot2``` package in R. Find out [how it works](https://ramnathv.github.io/pycon2014-r/visualize/ggplot2.html) and explore the [the documentation](http://docs.ggplot2.org/current/) to find the function that meets your visualization needs!
 
-## D3
+## D3.js
 
 D3 is a great JavaScript library for building some beautiful, interactive data visualizations. Before diving into D3, one should probably have the following:
 
