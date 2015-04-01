@@ -59,15 +59,15 @@ Is there anything worse than typing PROC SORT and PROC FREQ over and over again 
 
 D3 is a great JavaScript library for building some beautiful, interactive data visualizations. Before diving into D3, one should probably have the following:
 
-	• a basic knowledge of HTML/CSS,
-	• a basic knowledge of javascript,
-	• a fair understanding of data visualization principles.
+* a basic knowledge of HTML/CSS,
+* a basic knowledge of javascript,
+* a fair understanding of data visualization principles.
 
-This [Quora post](http://www.quora.com/How-do-I-learn-D3-js) fleshes out what “basic” means in this particular context. Good primers to get started with D3:
+Some resources to get started with D3:
 
 ### [Scott Murray’s D3 Book](http://chimera.labs.oreilly.com/books/1230000000345/index.html)
 
-Lots of code snippets, set-up guides, and worked examples
+Lots of code snippets, set-up guides, and worked examples.
 
 ### [Udacity Course](https://www.udacity.com/course/ud507)
 
