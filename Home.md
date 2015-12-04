@@ -3,7 +3,11 @@ Open Coding Labs Wiki!
 
 Welcome!
 
-This wiki is your home base to find different resources that the PHDS team have found over the years. There are two different tracks: the beginner track, and the intermediate track.
+This wiki is your home base to find different resources that the PHDS team have found over the years. There are 4 sections:
+- [R Programming](https://github.com/public-health-data-scientists/open-coding-labs/wiki#r-programming-track)
+- [Python Programming](https://github.com/public-health-data-scientists/open-coding-labs/wiki#python-programming-track)
+- [SQL](https://github.com/public-health-data-scientists/open-coding-labs/wiki#sql-track)
+- [Guides and General Resources](https://github.com/public-health-data-scientists/open-coding-labs/wiki#guides-and-general-resources)
  
 -------------
 
