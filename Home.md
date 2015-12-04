@@ -22,7 +22,7 @@ This wiki is your home base to find different resources that the PHDS team have 
 # Python Programming Track
 ![](http://i.stack.imgur.com/jBli3.png)
 
-- [Resources](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Python-Resources): Some resources to get you started with you Python programming journey
+- [Resources](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Python-Resources): Some resources to get you started with your Python programming journey
 
 ----------
 
