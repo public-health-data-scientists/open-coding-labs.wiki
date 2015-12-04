@@ -1,10 +1,11 @@
 Here are some useful links to materials that you can find online to get started with data science!
 
 # Guides
-* [Getting Started with Data Science and Analyis](http://chendaniely.github.io/blog/2015/05/05/getting-started-with-data-science/) - Data Science Introduction Guide (Data Science)
+* [Getting Started with Data Science and Analysis](http://chendaniely.github.io/blog/2015/05/05/getting-started-with-data-science/) - Data Science Introduction Guide (Data Science)
 
 # Websites
 * [Software Carpentry Website](http://software-carpentry.org/lessons.html) - Free Lessons on Scientific Computing (Computer Science, Data Science, Scientific Computing)
+* [Big Data University](http://bigdatauniversity.com/) - Free Online Courses on Data Science and Analytics (Computer Science, Data Science, Databases)
 
 # Books
 * [Think Python](http://www.greenteapress.com/thinkpython/) - Learn Python as a Programming Language (Computer Science)
