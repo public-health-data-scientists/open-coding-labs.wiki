@@ -11,23 +11,23 @@ This wiki is your home base to find different resources that the PHDS team have 
  
 -------------
 
-![](http://howtolearn.me/wp-content/uploads/2014/08/r-programming-logo.png)
 # R Programming Track
+![](http://howtolearn.me/wp-content/uploads/2014/08/r-programming-logo.png)
 
 - [Beginner Track](https://github.com/public-health-data-scientists/open-coding-labs/wiki/R-Beginner-Track): if you don't know what *variable assignment* and *if-else statements* are, we recommend that you start here.
 - [Intermediate Track](https://github.com/public-health-data-scientists/open-coding-labs/wiki/R-Intermediate-Track): if you are curious what *function definition* and *for/while* loops are, then look no further!
 
 ----------
 
-![](http://i.stack.imgur.com/jBli3.png)
 # Python Programming Track
+![](http://i.stack.imgur.com/jBli3.png)
 
 - [Resources](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Resources): Some resources to get you started with you Python programming journey
 
 ----------
 
-![](http://tapoueh.org/images/sql-logo.png)
 # SQL Track
+![](http://tapoueh.org/images/sql-logo.png)
 * [SQL Online Tutorial](http://campus.codeschool.com/courses/try-sql/contents) - Free SQL Tutorial Databases
 * [Learn SQL the Hardway](http://sql.learncodethehardway.org/) - same idea as Learn Python the Hard Way, but with SQL
 
