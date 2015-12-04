@@ -5,9 +5,27 @@ Welcome!
 
 This wiki is your home base to find different resources that the PHDS team have found over the years. There are two different tracks: the beginner track, and the intermediate track.
 
-## R Programming Track
-- [Beginner Track](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Beginner-Track): if you don't know what *variable assignment* and *if-else statements* are, we recommend that you start here.
-- [Intermediate Track](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Intermediate-Track): if you are curious what *function definition* and *for/while* loops are, then look no further!
+# Guides and General Resources (R, Python, Data Science)
+* [Getting Started with Data Science and Analysis](http://chendaniely.github.io/blog/2015/05/05/getting-started-with-data-science/) - Data Science Introduction Guide (Data Science)
+* [Software Carpentry Website](http://software-carpentry.org/lessons.html) - Free Lessons on Scientific Computing (Computer Science, Data Science, Scientific Computing)
+ 
+-------------
 
-## Resources: Guides, Tutorials, and Websites
-- [Resources](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Resources)
+![](http://howtolearn.me/wp-content/uploads/2014/08/r-programming-logo.png)
+# R Programming Track
+
+- [Beginner Track](https://github.com/public-health-data-scientists/open-coding-labs/wiki/R-Beginner-Track): if you don't know what *variable assignment* and *if-else statements* are, we recommend that you start here.
+- [Intermediate Track](https://github.com/public-health-data-scientists/open-coding-labs/wiki/R-Intermediate-Track): if you are curious what *function definition* and *for/while* loops are, then look no further!
+
+----------
+
+![](http://i.stack.imgur.com/jBli3.png)
+# Python Programming Track
+
+- [Resources](https://github.com/public-health-data-scientists/open-coding-labs/wiki/Resources): Some resources to get you started with you Python programming journey
+
+----------
+
+![](http://tapoueh.org/images/sql-logo.png)
+# SQL Track
+* [Learn SQL Online](http://campus.codeschool.com/courses/try-sql/contents) - Free SQL Tutorial Databases
