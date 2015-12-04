@@ -4,10 +4,6 @@ Open Coding Labs Wiki!
 Welcome!
 
 This wiki is your home base to find different resources that the PHDS team have found over the years. There are two different tracks: the beginner track, and the intermediate track.
-
-# Guides and General Resources (R, Python, Data Science)
-* [Getting Started with Data Science and Analysis](http://chendaniely.github.io/blog/2015/05/05/getting-started-with-data-science/) - Data Science Introduction Guide (Data Science)
-* [Software Carpentry Website](http://software-carpentry.org/lessons.html) - Free Lessons on Scientific Computing (Computer Science, Data Science, Scientific Computing)
  
 -------------
 
@@ -28,4 +24,12 @@ This wiki is your home base to find different resources that the PHDS team have 
 
 ![](http://tapoueh.org/images/sql-logo.png)
 # SQL Track
-* [Learn SQL Online](http://campus.codeschool.com/courses/try-sql/contents) - Free SQL Tutorial Databases
+* [SQL Online Tutorial](http://campus.codeschool.com/courses/try-sql/contents) - Free SQL Tutorial Databases
+* [Learn SQL the Hardway](http://sql.learncodethehardway.org/) - same idea as Learn Python the Hard Way, but with SQL
+
+----------
+
+# Guides and General Resources 
+## Data Science and Scientific Computing
+* [Getting Started with Data Science and Analysis](http://chendaniely.github.io/blog/2015/05/05/getting-started-with-data-science/) - Data Science Introduction Guide
+* [Software Carpentry Website](http://software-carpentry.org/lessons.html) - Free Lessons on Scientific Computing
